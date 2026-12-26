@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.YTube" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/ytube_primary</item>
+        <item name="android:windowBackground">@color/ytube_background</item>
+        <item name="android:statusBarColor">@color/ytube_background</item>
+        <item name="android:navigationBarColor">@color/ytube_background</item>
+    </style>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ytube_primary">#C29B00</color>
+    <color name="ytube_background">#0F0F0F</color>
+    <color name="ytube_surface">#1A1A1A</color>
+    <color name="ytube_text">#F5F5F5</color>
+</resources>
